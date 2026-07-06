@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactive App Prototype</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="phone">
+
+<!-- Home Screen -->
+<div id="home" class="screen active">
+<h1>Study App</h1>
+
+<button onclick="showScreen('courses')">
+View Courses
+</button>
+
+<button onclick="showScreen('profile')">
+Profile
+</button>
+</div>
+
+<!-- Courses Screen -->
+<div id="courses" class="screen">
+<h2>Courses</h2>
+
+<div class="card">Web Development</div>
+<div class="card">UI/UX Design</div>
+<div class="card">Cyber Security</div>
+
+<button onclick="showScreen('home')">
+Back
+</button>
+</div>
+
+<!-- Profile Screen -->
+<div id="profile" class="screen">
+<h2>Student Profile</h2>
+
+<p>Name: Mathan Kumar</p>
+
+<p>Department: IT</p>
+
+<button onclick="showScreen('home')">
+Back
+</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
